@@ -2,15 +2,15 @@ package hei.prog3.tdspring2;
 
 public class Student {
     private String reference;
-    private String FirstName;
-    private String LastName;
-    private Integer Age;
+    private String firstName;
+    private String lastName;
+    private Integer age;
 
     public Student(String reference, String firstName, String lastName, Integer age) {
         this.reference = reference;
-        FirstName = firstName;
-        LastName = lastName;
-        Age = age;
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.age = age;
     }
 
     public String getReference() {
@@ -22,26 +22,31 @@ public class Student {
     }
 
     public String getFirstName() {
-        return FirstName;
+        return firstName;
     }
 
     public void setFirstName(String firstName) {
-        FirstName = firstName;
+        this.firstName = firstName;
     }
 
     public String getLastName() {
-        return LastName;
+        return lastName;
     }
 
     public void setLastName(String lastName) {
-        LastName = lastName;
+        this.lastName = lastName;
     }
 
     public Integer getAge() {
-        return Age;
+        return age;
     }
 
     public void setAge(Integer age) {
-        Age = age;
+        this.age = age;
     }
+    //nom complet
+    public String getFullName(){
+        return this.firstName + " " + this.lastName;
+    }
+
 }
